@@ -40,7 +40,7 @@ on:
           lint task runs `whitespace -r`, so the binary must be on PATH.
         required: false
         type: string
-        default: "v0.1.6"
+        default: "v0.3.0"
       eza-version:
         description: >-
           eza-community/eza release tag to install, for repos whose code or
